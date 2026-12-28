@@ -22,6 +22,7 @@ I am an MCA student and software developer based in Bhubaneswar, India. I enjoy 
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [Setlo](https://github.com/iblamesagarr/setlo) | Local-first desktop LaTeX editor with Tectonic, an error coach, submission checks, KaTeX, and AI-assisted fixes. | Rust |
+| [PitWall Lab](https://github.com/iblamesagarr/pitwall) | Formula 1 analytics web app with race weekend hubs, tyre strategy charts, driver head-to-head comparisons, lap replay, and a podium predictor. | React, TypeScript, FastAPI, scikit-learn |
 | [StudioFlow](https://github.com/iblamesagarr/studioflow) | Full-stack studio operations platform for inquiries, pipelines, deliverables, and invoicing. | Next.js, TypeScript |
 | [ResumeIQ](https://github.com/iblamesagarr/ResumeIQ) | AI-powered resume analysis and India-focused job matching portal. | Next.js, TypeScript, Supabase |
 | [Aura Desktop](https://github.com/iblamesagarr/Aura-Desktop) | Face-attendance application with liveness detection and a computer-vision workflow. | Python, OpenCV, MySQL |
